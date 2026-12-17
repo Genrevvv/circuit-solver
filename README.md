@@ -21,5 +21,5 @@ pip install numpy
 
 **Run:**
 ```bash
-python main.py
+python g3_circuit_solver.py
 ```
