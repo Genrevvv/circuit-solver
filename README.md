@@ -1,11 +1,13 @@
 # Network Flow and Circuits – Group 3
 
-A Python implementation of Linear Algebra operations applied to Network Flow and Circuits.
+A Python implementation of Linear Algebra concepts for Network Flow and Circuits.
 
 **Features:**
-- RREF, Determinant, Solve, and Inverse
+- RREF
+- Determinant
+- System solver
+- Matrix inverse
 - Cramer's Rule
-- Matrix operations
 - NumPy verification
 
 **Requirements:**
